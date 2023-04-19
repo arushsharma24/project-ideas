@@ -8,7 +8,7 @@
 
 ---
 ### Unique Ideas:-
- - [ Adding soon ]
+ - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns.
 
 ---
 The aim of this repository is to store my ideas in an organized place so that they don't get lost in time as I usually tend to get quite interesting ideas often but since I don't implement them then and there the idea gets lost as well.
