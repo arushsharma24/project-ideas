@@ -5,6 +5,8 @@
  - A web browser
  - An interface for ChatGPT on mobile
  - Equivalent Salary Converter (customize parameters such as country, have estimates around, have a few standard results shown, have some graphs, give suggestions)
+ - A project to learn Typescript
+ - Using AWS Lambda to build something 
 
 ---
 ### Unique Ideas:-
