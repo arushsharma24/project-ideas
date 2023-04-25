@@ -1,6 +1,7 @@
 # Project Ideas by arushsharma24
  
 ### General project ideas
+ - A game. (work on a game in python or commit to Smith's game.)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
  - An interface for ChatGPT on mobile
