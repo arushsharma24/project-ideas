@@ -1,6 +1,7 @@
 # Project Ideas by arushsharma24
  
 ### General project ideas
+ - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
  - A game. (work on a game in python or commit to Smith's game.)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
