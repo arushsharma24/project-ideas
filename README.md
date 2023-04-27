@@ -9,6 +9,7 @@
  - A project to learn Typescript
  - Using AWS Lambda to build something 
  - An expenses analysis tool
+ - A good looking website which just does two things: each time it is reloaded, it has a quote from an anime, and the background is a scene (as close as possible to that quote).
 
 ---
 ### Unique Ideas:-
