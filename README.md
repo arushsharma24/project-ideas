@@ -14,7 +14,7 @@
 ---
 ### Unique Ideas:-
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
- - An API to give quotes from anime! Inspired from https://github.com/shevabam/breaking-bad-quotes, but I am going to do something different. I will not have to retrieve these quotes manually, because I can ask chatGPT to do it. I know it's inaccurate, but I tested it on some anime, and it seems to be doing actually good. So I'm going to give it a shot!
+ - General Quotes API by searching using an LLM. ~An API to give quotes from anime! Inspired from https://github.com/shevabam/breaking-bad-quotes, but I am going to do something different. I will not have to retrieve these quotes manually, because I can ask chatGPT to do it. I know it's inaccurate, but I tested it on some anime, and it seems to be doing actually good. So I'm going to give it a shot!~ (The anime idea already exists and is pretty huge).
  - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.
  - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
 
