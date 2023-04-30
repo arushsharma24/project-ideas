@@ -1,7 +1,7 @@
 # Project Ideas by arushsharma24
  
 ### General project ideas
- - A game. (work on a game in python or commit to Smith's game.)
+ - A game. (work on a game in python or commit to https://github.com/CapriciousRebel/bricks_and_balls/.)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
  - An interface for ChatGPT on mobile
@@ -13,6 +13,7 @@
 
 ---
 ### Unique Ideas:-
+ - Simple interface wala local play poker game
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
  - General Quotes API by searching using an LLM. ~An API to give quotes from anime! Inspired from https://github.com/shevabam/breaking-bad-quotes, but I am going to do something different. I will not have to retrieve these quotes manually, because I can ask chatGPT to do it. I know it's inaccurate, but I tested it on some anime, and it seems to be doing actually good. So I'm going to give it a shot!~ (The anime idea already exists and is pretty huge).
  - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.
