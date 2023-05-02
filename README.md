@@ -13,6 +13,7 @@
 
 ---
 ### Unique Ideas:-
+ - Barebones OS designed for a specific task. For example, a picture shower, a movie fetcher and player.
  - Simple interface wala local play poker game
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
  - General Quotes API by searching using an LLM. ~An API to give quotes from anime! Inspired from https://github.com/shevabam/breaking-bad-quotes, but I am going to do something different. I will not have to retrieve these quotes manually, because I can ask chatGPT to do it. I know it's inaccurate, but I tested it on some anime, and it seems to be doing actually good. So I'm going to give it a shot!~ (The anime idea already exists and is pretty huge).
