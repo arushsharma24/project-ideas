@@ -2,6 +2,7 @@
  
 ### General project ideas
  - A game. (work on a game in python or commit to https://github.com/CapriciousRebel/bricks_and_balls/.)
+ - An application using [voila](https://voila-gallery.org)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
  - An interface for ChatGPT on mobile
