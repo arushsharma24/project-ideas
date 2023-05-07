@@ -5,6 +5,7 @@
  - An application using [voila](https://voila-gallery.org)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
+ - A basic mobile app
  - An interface for ChatGPT on mobile
  - Equivalent Salary Converter (customize parameters such as country, have estimates around, have a few standard results shown, have some graphs, give suggestions)
  - A project to learn Typescript
