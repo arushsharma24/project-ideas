@@ -15,6 +15,7 @@
 ---
 ### Unique Ideas:-
  - Barebones OS designed for a specific task. For example, a picture shower, a movie fetcher and player.
+ - A program simulating a robot with it's own chain of thoughts, speech, hand gestures, vision, hearing. Simulation of life and how children grow.
  - Program that takes in a song and seperates into its component instruments. Will need to figure out how to separate the mixed signals.
  - Simple interface wala local play poker game
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
