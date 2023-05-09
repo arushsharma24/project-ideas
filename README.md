@@ -1,8 +1,9 @@
 # Project Ideas by arushsharma24
- 
-### General project ideas
+
 
 ## Ideas with code
+
+### General project ideas
  - A game. (work on a game in python or commit to https://github.com/CapriciousRebel/bricks_and_balls/.)
  - An application using [voila](https://voila-gallery.org)
  - Something similar to [ray.so](https://ray.so)
@@ -28,7 +29,7 @@
  - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
 
 ---
-## Creative Hobbyist
+## Artistic
  - A video montage of Roorkee, will need to take more videos of it.
  - A video montage of Amritsar.
 
