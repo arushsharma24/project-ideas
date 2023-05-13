@@ -8,7 +8,6 @@
  - An application using [voila](https://voila-gallery.org)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
- - A basic mobile app
  - An interface for ChatGPT on mobile
  - Equivalent Salary Converter (customize parameters such as country, have estimates around, have a few standard results shown, have some graphs, give suggestions)
  - A project to learn Typescript
@@ -40,5 +39,8 @@
 ### Ongoing
  - App to quickly open PDFs: [quickPDF](https://github.com/arushsharma24/quick-pdf)
 
+## Ideas Archive
+Archive of ideas of projects which are either done or dropped due to any reason.
+ - A basic mobile app: [Simple Webview App](https://github.com/arushsharma24/simple-webview-app)
 ---
 The aim of this repository is to store my ideas in an organized place so that they don't get lost in time as I usually tend to get quite interesting ideas often but since I don't implement them then and there the idea gets lost as well.
