@@ -1,10 +1,10 @@
 # Project Ideas by arushsharma24
 
 
-## Ideas with code
+## Code
 
 ### General project ideas
- - A game. (work on a game in python or commit to https://github.com/CapriciousRebel/bricks_and_balls/.)
+ - A game. (work on a game in python or commit to [bricks_and_balls](https://github.com/CapriciousRebel/bricks_and_balls/))
  - An application using [voila](https://voila-gallery.org)
  - Something similar to [ray.so](https://ray.so)
  - A web browser
@@ -28,12 +28,17 @@
  - General Quotes API by searching using an LLM. ~An API to give quotes from anime! Inspired from https://github.com/shevabam/breaking-bad-quotes, but I am going to do something different. I will not have to retrieve these quotes manually, because I can ask chatGPT to do it. I know it's inaccurate, but I tested it on some anime, and it seems to be doing actually good. So I'm going to give it a shot!~ (The anime idea already exists and is pretty huge).
  - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.
  - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
+ - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
 
 ---
-## Artistic
+## Art
  - A video montage of Roorkee, will need to take more videos of it.
  - A video montage of Amritsar.
 
+---
+#  Project tracking:
+### Ongoing
+ - App to quickly open PDFs: [quickPDF](https://github.com/arushsharma24/quick-pdf)
 
 ---
 The aim of this repository is to store my ideas in an organized place so that they don't get lost in time as I usually tend to get quite interesting ideas often but since I don't implement them then and there the idea gets lost as well.
