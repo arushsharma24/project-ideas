@@ -25,6 +25,7 @@
  - A messaging app with some unique features like:
     - Silent video on while they type (basically text + video, no audio)
     - Ability to leave conversation and other body language gestures.
+ - A reminder app that gives a reminder every 10 minutes to ask if the user is procrastinating or not.
  - A program simulating a robot with it's own chain of thoughts, speech, hand gestures, vision, hearing. Simulation of life and how children grow.
  - Program that takes in a song and seperates into its component instruments. Will need to figure out how to separate the mixed signals.
  - Simple interface wala local play poker game
