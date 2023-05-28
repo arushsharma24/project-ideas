@@ -18,6 +18,7 @@
  - A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.
  - A project where I write an OpenAPI specification.
  - Android bubblewrap game
+ - simple note/journal app
 
 ---
 ### Unique Ideas:-
