@@ -22,6 +22,7 @@
 
 ---
 ### Unique Ideas:-
+ - An app that takes in a video and recognizes guitar notes that are being played in it.
  - Barebones OS designed for a specific task. For example, a picture shower, a movie fetcher and player.
  - A messaging app with some unique features like:
     - Silent video on while they type (basically text + video, no audio)
