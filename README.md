@@ -20,6 +20,7 @@
  - Android bubblewrap game
  - simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.
  - make something to learn how that generative AI make one photo into a trippy long video thingy
+ - my own metronome app
 
 ---
 ### Unique Ideas:-
