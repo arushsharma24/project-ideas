@@ -46,6 +46,7 @@
  - A video montage of Roorkee, will need to take more videos of it.
  - A video montage of Amritsar.
  - A video of a me playing a song one note at a time, with those small chunks of videos combined. Can also make this a coding idea where I take in those videos and it outputs all those combined.
+ - A small trip montage
 
 ---
 #  Project tracking:
