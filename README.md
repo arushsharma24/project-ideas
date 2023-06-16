@@ -19,6 +19,7 @@
  - A project where I write an OpenAPI specification.
  - Android bubblewrap game
  - simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.
+ - General Quotes API by searching using an LLM. (The anime idea already exists and is pretty huge).
  - make something to learn how that generative AI make one photo into a trippy long video thingy
  - my own metronome app
 
@@ -35,7 +36,6 @@
  - Program that takes in a song and seperates into its component instruments. Will need to figure out how to separate the mixed signals.
  - Simple interface wala local play poker game
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
- - General Quotes API by searching using an LLM. ~An API to give quotes from anime! Inspired from https://github.com/shevabam/breaking-bad-quotes, but I am going to do something different. I will not have to retrieve these quotes manually, because I can ask chatGPT to do it. I know it's inaccurate, but I tested it on some anime, and it seems to be doing actually good. So I'm going to give it a shot!~ (The anime idea already exists and is pretty huge).
  - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.
  - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
  - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
