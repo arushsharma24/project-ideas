@@ -47,6 +47,8 @@
  - A video montage of Amritsar.
  - A video of a me playing a song one note at a time, with those small chunks of videos combined. Can also make this a coding idea where I take in those videos and it outputs all those combined.
  - A small trip montage
+ - A video with a voiceover of me talking
+ - A music video with AI generated video background with my own custom music made with FL Studio
 
 ---
 #  Project tracking:
