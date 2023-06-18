@@ -26,6 +26,7 @@
 
 ---
 ### Unique Ideas:-
+ - Insta reel doomscroll detector
  - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
  - A simple app in which I can add expenses by categories. Focus on a nice UI.
  - A script for that builds a README like this by reading from a json file or something like that. I can make edits to the JSON file and then when I run the script it should add that particular project to the description or something. In the JSON file, I can have for each entry different sections and categorizations to build the README, such as the types of classifications I want to seperate the page into, and then things like title, content, flags etc.
