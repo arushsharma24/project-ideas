@@ -22,24 +22,26 @@
  - General Quotes API by searching using an LLM. (The anime idea already exists and is pretty huge).
  - make something to learn how that generative AI make one photo into a trippy long video thingy
  - my own metronome app
+ - Simple interface wala local play poker game
 
 ---
 ### Unique Ideas:-
- - An app that takes in a video and recognizes guitar notes that are being played in it.
+ - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
  - A simple app in which I can add expenses by categories. Focus on a nice UI.
- - Barebones OS designed for a specific task. For example, a picture shower, a movie fetcher and player.
- - A messaging app with some unique features like:
-    - Silent video on while they type (basically text + video, no audio)
-    - Ability to leave conversation and other body language gestures.
+ - A script for that builds a README like this by reading from a json file or something like that. I can make edits to the JSON file and then when I run the script it should add that particular project to the description or something. In the JSON file, I can have for each entry different sections and categorizations to build the README, such as the types of classifications I want to seperate the page into, and then things like title, content, flags etc.
  - A reminder app that gives a reminder every 10 minutes to ask if the user is procrastinating or not.
- - A program simulating a robot with it's own chain of thoughts, speech, hand gestures, vision, hearing. Simulation of life and how children grow.
- - Program that takes in a song and seperates into its component instruments. Will need to figure out how to separate the mixed signals.
- - Simple interface wala local play poker game
+   - Can have multi device popups to ask.
+   - Obviously have the ability to configure time bracket.
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
  - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.
  - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
- - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
- - A script for that builds a README like this by reading from a json file or something like that. I can make edits to the JSON file and then when I run the script it should add that particular project to the description or something. In the JSON file, I can have for each entry different sections and categorizations to build the README, such as the types of classifications I want to seperate the page into, and then things like title, content, flags etc.
+ - Barebones OS designed for a specific task. For example, a picture shower, a movie fetcher and player.'
+ - A messaging app with some unique features like:
+   - Silent video on while they type (basically text + video, no audio)
+   - Ability to leave conversation and other body language gestures; basically, some way to include body language.
+ - Program that takes in a song and seperates into its component instruments. Will need to figure out how to separate the mixed signals.
+ - A program simulating a robot with it's own chain of thoughts, speech, hand gestures, vision, hearing. Simulation of life and how children grow.
+
 
 ---
 ## Art
