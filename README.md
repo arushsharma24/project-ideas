@@ -26,6 +26,7 @@
 
 ---
 ### Unique Ideas:-
+ - A simple website which shows if you had bought that IPO, how much money you would have today. Just a random and fun website.
  - Insta reel doomscroll detector
  - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
  - A simple app in which I can add expenses by categories. Focus on a nice UI.
