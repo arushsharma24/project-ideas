@@ -53,6 +53,7 @@
  - A small trip montage
  - A video with a voiceover of me talking
  - A music video with AI generated video background with my own custom music made with FL Studio
+ - An AMV
 
 ---
 #  Project tracking:
