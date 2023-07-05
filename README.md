@@ -10,11 +10,12 @@
  - Something similar to [ray.so](https://ray.so)
  - A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.
  - An expenses analysis tool
- - An interface for ChatGPT on mobile
  - Equivalent Salary Converter (customize parameters such as country, have estimates around, have a few standard results shown, have some graphs, give suggestions)
- - make something to learn how that generative AI make one photo into a trippy long video thingy
- - simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.
- - A good looking website which just does two things: each time it is reloaded, it has a quote from an anime, and the background is a scene (as close as possible to that quote).
+ - Make something to learn generative AI hands on (for eg. make one photo into a trippy long video thingy)
+ - Simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.
+ - Website which just does two things on reload:
+    - Have a quote from an anime 
+    - Set the background to a scene (as close as possible to that quote).
  - A project to learn Typescript
  - Using AWS Lambda to build something 
  - Good looking website for password strength checker.
