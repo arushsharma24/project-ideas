@@ -4,6 +4,7 @@
 ## Code
 
 ### General project ideas
+ - My own portfolio website (to be hosted on arushsharma24.github.io, and using next.js)
  - A game. (work on a game in python or commit to [bricks_and_balls](https://github.com/CapriciousRebel/bricks_and_balls/))
  - An application using [voila](https://voila-gallery.org)
  - Something similar to [ray.so](https://ray.so)
