@@ -5,25 +5,25 @@
 
 ### General project ideas
  - My own portfolio website (to be hosted on arushsharma24.github.io, and using next.js)
- - A game. (work on a game in python or commit to [bricks_and_balls](https://github.com/CapriciousRebel/bricks_and_balls/))
- - An application using [voila](https://voila-gallery.org)
+ - Metronome app
+ - Android bubblewrap game
  - Something similar to [ray.so](https://ray.so)
- - A web browser
+ - A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.
+ - An expenses analysis tool
  - An interface for ChatGPT on mobile
  - Equivalent Salary Converter (customize parameters such as country, have estimates around, have a few standard results shown, have some graphs, give suggestions)
+ - make something to learn how that generative AI make one photo into a trippy long video thingy
+ - simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.
+ - A good looking website which just does two things: each time it is reloaded, it has a quote from an anime, and the background is a scene (as close as possible to that quote).
  - A project to learn Typescript
  - Using AWS Lambda to build something 
- - An expenses analysis tool
- - A good looking website which just does two things: each time it is reloaded, it has a quote from an anime, and the background is a scene (as close as possible to that quote).
  - Good looking website for password strength checker.
- - A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.
  - A project where I write an OpenAPI specification.
- - Android bubblewrap game
- - simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.
+ - An application using [voila](https://voila-gallery.org)
+ - A game. (work on a game in python or commit to [bricks_and_balls](https://github.com/CapriciousRebel/bricks_and_balls/))
  - General Quotes API by searching using an LLM. (The anime idea already exists and is pretty huge).
- - make something to learn how that generative AI make one photo into a trippy long video thingy
- - my own metronome app
  - Simple interface wala local play poker game
+ - A web browser
 
 ---
 ### Unique Ideas:-
