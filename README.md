@@ -30,12 +30,14 @@
 ### Unique Ideas:-
  - A simple website which shows if you had bought that IPO, how much money you would have today. Just a random and fun website.
  - Insta reel doomscroll detector
+ - A page to just have different vibes (anarchy, peace, annoying-afternoon and so on). On clicking that (a selector can be in the middle of the page (no scroll) to select between pages. when selected, change the BG and music to give those vibes. Have a popup option too so that that vibe has a page of it's own which can be embedded, used in the bg etc.
  - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
  - A simple app in which I can add expenses by categories. Focus on a nice UI.
  - A script for that builds a README like this by reading from a json file or something like that. I can make edits to the JSON file and then when I run the script it should add that particular project to the description or something. In the JSON file, I can have for each entry different sections and categorizations to build the README, such as the types of classifications I want to seperate the page into, and then things like title, content, flags etc.
  - A reminder app that gives a reminder every 10 minutes to ask if the user is procrastinating or not.
    - Can have multi device popups to ask.
    - Obviously have the ability to configure time bracket.
+ - A bot that can basically act like a person who connects people. For example I'll tell them that I want this done or need to know more about this, now there should be a list or something of concerned people for different things and it should reach out to that person deciding on the information that is passed to it. Soukds like a good automation idea to me.
  - An app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus
  - An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.
  - A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.
