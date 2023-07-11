@@ -16,6 +16,7 @@
  - Website which just does two things on reload:
     - Have a quote from an anime 
     - Set the background to a scene (as close as possible to that quote).
+ - Make a meme fetch tool (ref: [awesome-fetch](https://github.com/beucismis/awesome-fetch))
  - A project to learn Typescript
  - Using AWS Lambda to build something 
  - Good looking website for password strength checker.
