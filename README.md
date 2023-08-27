@@ -30,6 +30,7 @@
 ---
 ### Unique Ideas:-
  - A simple website which shows if you had bought that IPO, how much money you would have today. Just a random and fun website.
+ - Simple counter app that shows a graph (eg count of junk food)
  - Insta reel doomscroll detector
  - A page to just have different vibes (anarchy, peace, annoying-afternoon and so on). On clicking that (a selector can be in the middle of the page (no scroll) to select between pages. when selected, change the BG and music to give those vibes. Have a popup option too so that that vibe has a page of it's own which can be embedded, used in the bg etc.
  - A project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.
