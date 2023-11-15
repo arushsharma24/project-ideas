@@ -4,7 +4,11 @@
 ## Code
 
 ### General project ideas
- - My own portfolio website (to be hosted on arushsharma24.github.io, and using next.js)
+ - My own portfolio website
+    - Hosted on arushsharma24.github.io
+    - Build using Next.JS
+    - Have a page called - Playground - where link to projects I have built
+    - Have simple games with a pretty UI - for example like a TicTacToe game 
  - Metronome app
  - Android bubblewrap game
  - Something similar to [ray.so](https://ray.so)
