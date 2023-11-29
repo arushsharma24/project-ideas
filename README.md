@@ -33,6 +33,8 @@
 
 ---
 ### Unique Ideas:-
+ - An app - Do This Now - When you open this app, have a few screens to choose from - Explore (have list of tasks), where you can have filters to choose from all the tasks that you have, based on how much time do you want to spend on the task, what type of tasks are okay (physical work, mentally dull work, challenging work, thought provoking work, artistic work etc). The aim is for this app to be something that a user can make a part of their life and can open this and decide what to do. Home screen can have charts on past activity, productivity spikes, motivational quotes etc. To add the tasks, have a hovering circular + in the bottom right like usual, and make the process of adding a task easy - try to not make all criteria compulsary. And in filters add a check to "allow untagged tasks" so basically if there are a few un tagged tasks, they also show up.
+ - An extension of the above app - Wear This - give filters like event, time of the day, weather, season etc, and get outfit suggestions. First the user would have to add the clothes and all, so an important part of this becomes making that data entry UI simpler.
  - A simple website which shows if you had bought that IPO, how much money you would have today. Just a random and fun website.
  - Simple counter app that shows a graph (eg count of junk food)
  - Insta reel doomscroll detector
