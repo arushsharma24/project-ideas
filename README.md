@@ -11,6 +11,7 @@
     - Have simple games with a pretty UI - for example like a TicTacToe game 
  - Metronome app
  - Android bubblewrap game
+ - A website where users can add a song and a group of pictures and then you can get the pics to be at the beat. (Need to check how people currently do this)
  - Something similar to [ray.so](https://ray.so)
  - A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.
  - An expenses analysis tool
