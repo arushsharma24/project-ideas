@@ -4,11 +4,6 @@
 ## Code
 
 ### General project ideas
- - My own portfolio website
-    - Hosted on arushsharma24.github.io
-    - Build using Next.JS
-    - Have a page called - Playground - where link to projects I have built
-    - Have simple games with a pretty UI - for example like a TicTacToe game 
  - Metronome app
  - Android bubblewrap game
  - A website where users can add a song and a group of pictures and then you can get the pics to be at the beat. (Need to check how people currently do this)
@@ -75,6 +70,12 @@
 #  Project tracking:
 ### Ongoing
  - App to quickly open PDFs: [quickPDF](https://github.com/arushsharma24/quick-pdf)
+ - My own portfolio website: [arushsharma24.github.io](https://github.com/arushsharma24/arushsharma24.github.io)
+    - [x] Hosted on arushsharma24.github.io
+    - [x] Build using Next.JS
+    - [ ] Add images and some basic CSS fixes.
+    - [ ] Have a page called - Playground - where link to projects I have built
+    - [ ] Have simple games with a pretty UI - for example like a TicTacToe game 
 
 ## Ideas Archive
 Archive of ideas of projects which are either done or dropped due to any reason.
