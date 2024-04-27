@@ -7,6 +7,7 @@
  - Metronome app
  - Android bubblewrap game
  - A website where users can add a song and a group of pictures and then you can get the pics to be at the beat. (Need to check how people currently do this)
+ - A website where users can vote on what they think is a popular party song.
  - A simple android app to download and watch youtube videos / playlists (solve my own problems)
  - Something similar to [ray.so](https://ray.so)
  - A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.
