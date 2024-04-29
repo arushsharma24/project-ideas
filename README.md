@@ -27,6 +27,7 @@
  - A game. (work on a game in python or commit to [bricks_and_balls](https://github.com/CapriciousRebel/bricks_and_balls/))
  - General Quotes API by searching using an LLM. (The anime idea already exists and is pretty huge).
  - Simple interface wala local play poker game
+ - Clipboard manager - simple app. Name:- "clipbored"
  - A web browser
 
 ---
