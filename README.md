@@ -33,6 +33,7 @@
 ---
 ### Unique Ideas:-
  - A widget for the nothing phone compass app like instead of north, it shows only one direction with the heart ❤️ icon instead of the standard N for north. The heart icon will basically point towards the location the user has saved as his heart.
+ - Hair loss quantification from images app - big and great project.
  - A spotlight alternative for android - instead of the app drawer, open this search window with glassy background 
  - An app - Do This Now - When you open this app, have a few screens to choose from - Explore (have list of tasks), where you can have filters to choose from all the tasks that you have, based on how much time do you want to spend on the task, what type of tasks are okay (physical work, mentally dull work, challenging work, thought provoking work, artistic work etc). The aim is for this app to be something that a user can make a part of their life and can open this and decide what to do. Home screen can have charts on past activity, productivity spikes, motivational quotes etc. To add the tasks, have a hovering circular + in the bottom right like usual, and make the process of adding a task easy - try to not make all criteria compulsary. And in filters add a check to "allow untagged tasks" so basically if there are a few un tagged tasks, they also show up.
  - Make something with the [Nothing Glyph Developer Kit](https://github.com/Nothing-Developer-Programme/Glyph-Developer-Kit)
