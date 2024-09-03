@@ -29,13 +29,13 @@ jobs:
 
     - name: Configure Git
       run: |
-        git config user.name "GitHub App"
-        git config user.email "github-app@example.com"
+        git config user.name "sherlock-github-app-arush[bot]"
+        git config user.email "985828+sherlock-github-app-arush[bot]@users.noreply.github.com"
 
     - name: Create test file
       run: |
         mkdir -p tests
-        echo "This is a test file created by the GitHub App" > tests/test_file.txt
+        echo "This is another test file created by the GitHub App" > tests/test_file.txt
         git add tests/test_file.txt
 
     - name: Generate test names
