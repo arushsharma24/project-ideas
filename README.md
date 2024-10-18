@@ -5,6 +5,8 @@
 
 ### General project ideas
  - Metronome app
+ - Monthly salary calculator post tax (basic and advanced)
+ - Splitwise app
  - Android bubblewrap game
  - A website where users can add a song and a group of pictures and then you can get the pics to be at the beat. (Need to check how people currently do this)
  - A website where users can vote on what they think is a popular party song.
