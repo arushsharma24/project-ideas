@@ -5,6 +5,9 @@
 
 ### General project ideas
  - Metronome app
+ - App to track my activity log of the day
+    - Every 30mins, send a notification - log what I was doing in the last 3x 10-minute buckets
+    - Have a mode to start a mode - ask confirmation to continue every 30 mins
  - Monthly salary calculator post tax (basic and advanced)
  - Splitwise app
  - Android bubblewrap game
