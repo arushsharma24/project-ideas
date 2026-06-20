@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Ideas</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --text-muted: #8b949e;
+      --accent: #58a6ff;
+      --green: #3fb950;
+      --yellow: #d29922;
+      --red: #f85149;
+      --purple: #bc8cff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1 { font-size: 1.8rem; margin-bottom: 0.5rem; }
+
+    .header-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      font-size: 0.9rem;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+      align-items: center;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.35rem 0.75rem;
+      border-radius: 2rem;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .filter-btn:hover { border-color: var(--accent); color: var(--text); }
+    .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #000; }
+
+    .filter-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      align-self: center;
+      margin-right: 0.25rem;
+    }
+
+    .sort-select, .edit-select, .edit-input {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.35rem 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .edit-input {
+      cursor: text;
+      width: 100%;
+    }
+
+    .edit-textarea {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.5rem 0.75rem;
+      border-radius: 0.5rem;
+      font-size: 0.8rem;
+      width: 100%;
+      min-height: 80px;
+      resize: vertical;
+      font-family: inherit;
+      line-height: 1.5;
+    }
+
+    .stats {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .ideas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 1rem;
+    }
+
+    .idea-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.25rem;
+      transition: border-color 0.15s;
+      position: relative;
+    }
+
+    .idea-card:hover { border-color: var(--accent); }
+    .idea-card.status-dropped { opacity: 0.5; }
+    .idea-card.status-dropped:hover { opacity: 0.8; }
+    .idea-card.status-ongoing { border-left: 3px solid var(--green); }
+    .idea-card.status-done { border-left: 3px solid var(--purple); }
+    .idea-card.editing { border-color: var(--yellow); border-width: 2px; opacity: 1; }
+
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 0.5rem;
+      gap: 0.5rem;
+    }
+
+    .card-title { font-size: 1rem; font-weight: 600; }
+    .card-title a { color: var(--accent); text-decoration: none; }
+    .card-title a:hover { text-decoration: underline; }
+
+    .effort-badge {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 1rem;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .effort-weekend { background: #1a3a1a; color: var(--green); }
+    .effort-side-project { background: #2a2000; color: var(--yellow); }
+    .effort-major { background: #2d1a1a; color: var(--red); }
+
+    .card-description {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-bottom: 0.75rem;
+      white-space: pre-wrap;
+      max-height: 4.5em;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .card-description.expanded { max-height: none; }
+
+    .expand-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-size: 0.75rem;
+      cursor: pointer;
+      padding: 0;
+      margin-bottom: 0.5rem;
+    }
+
+    .card-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+
+    .tag {
+      font-size: 0.7rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 1rem;
+      background: #1c2128;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0.75rem;
+      padding-top: 0.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .category-badge {
+      font-size: 0.7rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 0.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      font-weight: 600;
+    }
+
+    .cat-code { background: #1a2b40; color: var(--accent); }
+    .cat-art { background: #2a1a3a; color: var(--purple); }
+    .cat-learning { background: #1a3a2a; color: var(--green); }
+
+    .status-label { font-size: 0.7rem; color: var(--text-muted); font-style: italic; }
+
+    .drop-reason {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-style: italic;
+      margin-top: 0.5rem;
+    }
+
+    /* Action buttons */
+    .btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.4rem 0.8rem;
+      border-radius: 0.5rem;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-primary { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 600; }
+    .btn-primary:hover { background: #79b8ff; color: #000; }
+    .btn-danger { border-color: var(--red); color: var(--red); }
+    .btn-danger:hover { background: var(--red); color: #000; }
+    .btn-success { border-color: var(--green); color: var(--green); }
+    .btn-success:hover { background: var(--green); color: #000; }
+
+    .btn-small {
+      padding: 0.2rem 0.5rem;
+      font-size: 0.7rem;
+    }
+
+    .top-actions {
+      display: flex;
+      gap: 0.5rem;
+      align-items: center;
+    }
+
+    /* Edit card button */
+    .card-edit-btn {
+      position: absolute;
+      top: 0.5rem;
+      right: 0.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 0.2rem 0.4rem;
+      border-radius: 0.35rem;
+      font-size: 0.7rem;
+      cursor: pointer;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+
+    .idea-card:hover .card-edit-btn { opacity: 1; }
+    .card-edit-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* Edit form within card */
+    .edit-form { display: flex; flex-direction: column; gap: 0.6rem; }
+    .edit-row { display: flex; gap: 0.5rem; align-items: center; }
+    .edit-row label {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      min-width: 60px;
+      text-transform: uppercase;
+    }
+    .edit-row .edit-input, .edit-row .edit-select { flex: 1; }
+    .edit-actions { display: flex; gap: 0.5rem; justify-content: flex-end; margin-top: 0.5rem; }
+
+    /* Modal / overlay for settings */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      padding: 2rem;
+      max-width: 500px;
+      width: 90%;
+    }
+
+    .modal h2 { margin-bottom: 1rem; font-size: 1.2rem; }
+    .modal p { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 1rem; }
+    .modal input[type="password"], .modal input[type="text"] {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.6rem 0.8rem;
+      border-radius: 0.5rem;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+      font-family: monospace;
+    }
+    .modal .btn { margin-right: 0.5rem; }
+
+    /* Add idea form */
+    .add-form-container {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      display: none;
+    }
+
+    .add-form-container.visible { display: block; }
+    .add-form-container h3 { margin-bottom: 1rem; font-size: 1rem; }
+
+    /* Toast notifications */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.75rem 1.25rem;
+      border-radius: 0.5rem;
+      font-size: 0.85rem;
+      z-index: 2000;
+      transition: opacity 0.3s;
+    }
+
+    .toast-success { border-color: var(--green); color: var(--green); }
+    .toast-error { border-color: var(--red); color: var(--red); }
+
+    /* Unsaved changes indicator */
+    .unsaved-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border-top: 2px solid var(--yellow);
+      padding: 0.75rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 500;
+      display: none;
+    }
+
+    .unsaved-bar.visible { display: flex; }
+    .unsaved-bar span { color: var(--yellow); font-size: 0.85rem; }
+
+    @media (max-width: 600px) {
+      body { padding: 1rem; }
+      .ideas-grid { grid-template-columns: 1fr; }
+      .controls { flex-direction: column; align-items: flex-start; }
+      .header-row { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header-row">
+    <h1>Project Ideas</h1>
+    <div class="top-actions">
+      <button class="btn" id="add-btn">+ Add Idea</button>
+      <button class="btn" id="settings-btn">Settings</button>
+    </div>
+  </div>
+  <p class="subtitle">by arushsharma24 &mdash; filter, sort, browse, and edit</p>
+
+  <!-- Add Idea Form -->
+  <div class="add-form-container" id="add-form-container">
+    <h3>New Idea</h3>
+    <div class="edit-form">
+      <div class="edit-row">
+        <label>Title</label>
+        <input class="edit-input" type="text" id="new-title" placeholder="Short title for the idea">
+      </div>
+      <div class="edit-row">
+        <label>Description</label>
+      </div>
+      <textarea class="edit-textarea" id="new-description" placeholder="Your raw idea text, as detailed as you want..."></textarea>
+      <div class="edit-row">
+        <label>Category</label>
+        <select class="edit-select" id="new-category">
+          <option value="code">code</option>
+          <option value="art">art</option>
+          <option value="learning">learning</option>
+        </select>
+      </div>
+      <div class="edit-row">
+        <label>Effort</label>
+        <select class="edit-select" id="new-effort">
+          <option value="side-project" selected>side-project</option>
+          <option value="weekend">weekend</option>
+          <option value="major">major</option>
+        </select>
+      </div>
+      <div class="edit-row">
+        <label>Tags</label>
+        <input class="edit-input" type="text" id="new-tags" placeholder="comma-separated: web, tool, fun">
+      </div>
+      <div class="edit-actions">
+        <button class="btn" onclick="hideAddForm()">Cancel</button>
+        <button class="btn btn-primary" onclick="addNewIdea()">Add Idea</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Filters -->
+  <div class="controls">
+    <span class="filter-label">Status:</span>
+    <div class="filter-group" id="status-filters"></div>
+  </div>
+  <div class="controls">
+    <span class="filter-label">Category:</span>
+    <div class="filter-group" id="category-filters"></div>
+  </div>
+  <div class="controls">
+    <span class="filter-label">Effort:</span>
+    <div class="filter-group" id="effort-filters"></div>
+  </div>
+  <div class="controls">
+    <span class="filter-label">Tags:</span>
+    <div class="filter-group" id="tag-filters"></div>
+  </div>
+  <div class="controls">
+    <span class="filter-label">Sort:</span>
+    <select class="sort-select" id="sort-select">
+      <option value="effort">Effort (quickest first)</option>
+      <option value="category">Category</option>
+      <option value="id">Original order</option>
+    </select>
+  </div>
+
+  <p class="stats" id="stats"></p>
+  <div class="ideas-grid" id="ideas-grid"></div>
+
+  <!-- Unsaved changes bar -->
+  <div class="unsaved-bar" id="unsaved-bar">
+    <span id="unsaved-text">Unsaved changes</span>
+    <div>
+      <button class="btn btn-danger btn-small" onclick="discardChanges()">Discard</button>
+      <button class="btn btn-success btn-small" onclick="saveToGitHub()">Save to GitHub</button>
+    </div>
+  </div>
+
+  <script>
+    // --- State ---
+    let ideas = [];
+    let originalIdeas = []; // snapshot for dirty checking
+    let hasUnsavedChanges = false;
+    let activeFilters = { status: new Set(['idea', 'ongoing']), category: new Set(), effort: new Set(), tags: new Set() };
+    let sortBy = 'effort';
+    let editingId = null;
+
+    const REPO_OWNER = 'arushsharma24';
+    const REPO_NAME = 'project-ideas';
+    const FILE_PATH = 'ideas.json';
+    const BRANCH = 'main';
+
+    const effortOrder = { 'weekend': 0, 'side-project': 1, 'major': 2 };
+
+    // --- Init ---
+    async function init() {
+      const res = await fetch('ideas.json');
+      ideas = await res.json();
+      originalIdeas = JSON.parse(JSON.stringify(ideas));
+      buildFilters();
+      render();
+
+      document.getElementById('add-btn').addEventListener('click', showAddForm);
+      document.getElementById('settings-btn').addEventListener('click', showSettings);
+    }
+
+    // --- Token management ---
+    function getToken() {
+      return localStorage.getItem('gh_token');
+    }
+
+    function setToken(token) {
+      localStorage.setItem('gh_token', token);
+    }
+
+    function clearToken() {
+      localStorage.removeItem('gh_token');
+    }
+
+    // --- Settings modal ---
+    function showSettings() {
+      const token = getToken();
+      const overlay = document.createElement('div');
+      overlay.className = 'modal-overlay';
+      overlay.innerHTML = `
+        <div class="modal">
+          <h2>Settings</h2>
+          <p>Enter a GitHub Personal Access Token with <code>repo</code> scope (or fine-grained with Contents read/write). 
+             Stored only in your browser's localStorage. Never sent anywhere except api.github.com.</p>
+          <input type="password" id="token-input" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" value="${token || ''}">
+          <p style="font-size:0.75rem; color: var(--text-muted);">
+            Create one at: Settings > Developer settings > Personal access tokens > Fine-grained tokens<br>
+            Permissions needed: Contents (read and write) on this repo only.
+          </p>
+          <button class="btn btn-primary" onclick="saveToken()">Save Token</button>
+          <button class="btn btn-danger" onclick="removeToken()">Remove Token</button>
+          <button class="btn" onclick="closeModal()">Close</button>
+        </div>
+      `;
+      document.body.appendChild(overlay);
+      overlay.addEventListener('click', (e) => { if (e.target === overlay) closeModal(); });
+    }
+
+    function saveToken() {
+      const input = document.getElementById('token-input');
+      const val = input.value.trim();
+      if (val) {
+        setToken(val);
+        toast('Token saved', 'success');
+      }
+      closeModal();
+    }
+
+    function removeToken() {
+      clearToken();
+      toast('Token removed', 'success');
+      closeModal();
+    }
+
+    function closeModal() {
+      const overlay = document.querySelector('.modal-overlay');
+      if (overlay) overlay.remove();
+    }
+
+    // --- GitHub API ---
+    async function saveToGitHub() {
+      const token = getToken();
+      if (!token) {
+        showSettings();
+        toast('Set a GitHub token first', 'error');
+        return;
+      }
+
+      const content = JSON.stringify(ideas, null, 2) + '\n';
+      const encoded = btoa(unescape(encodeURIComponent(content)));
+
+      try {
+        // Get current file SHA (required for update)
+        const getRes = await fetch(
+          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${FILE_PATH}?ref=${BRANCH}`,
+          { headers: { 'Authorization': `Bearer ${token}`, 'Accept': 'application/vnd.github.v3+json' } }
+        );
+
+        if (!getRes.ok) {
+          const err = await getRes.json();
+          throw new Error(err.message || `HTTP ${getRes.status}`);
+        }
+
+        const fileData = await getRes.json();
+        const sha = fileData.sha;
+
+        // Commit the update
+        const putRes = await fetch(
+          `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/contents/${FILE_PATH}`,
+          {
+            method: 'PUT',
+            headers: {
+              'Authorization': `Bearer ${token}`,
+              'Accept': 'application/vnd.github.v3+json',
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              message: `update ideas.json via web UI`,
+              content: encoded,
+              sha: sha,
+              branch: BRANCH,
+            }),
+          }
+        );
+
+        if (!putRes.ok) {
+          const err = await putRes.json();
+          throw new Error(err.message || `HTTP ${putRes.status}`);
+        }
+
+        originalIdeas = JSON.parse(JSON.stringify(ideas));
+        markClean();
+        toast('Saved to GitHub!', 'success');
+      } catch (err) {
+        toast(`Save failed: ${err.message}`, 'error');
+      }
+    }
+
+    // --- Dirty state tracking ---
+    function markDirty() {
+      hasUnsavedChanges = true;
+      document.getElementById('unsaved-bar').classList.add('visible');
+      const count = countChanges();
+      document.getElementById('unsaved-text').textContent = `${count} unsaved change${count !== 1 ? 's' : ''}`;
+    }
+
+    function markClean() {
+      hasUnsavedChanges = false;
+      document.getElementById('unsaved-bar').classList.remove('visible');
+    }
+
+    function countChanges() {
+      let count = 0;
+      if (ideas.length !== originalIdeas.length) return Math.abs(ideas.length - originalIdeas.length);
+      for (let i = 0; i < ideas.length; i++) {
+        if (JSON.stringify(ideas[i]) !== JSON.stringify(originalIdeas.find(o => o.id === ideas[i].id))) count++;
+      }
+      return count || 1;
+    }
+
+    function discardChanges() {
+      ideas = JSON.parse(JSON.stringify(originalIdeas));
+      editingId = null;
+      markClean();
+      render();
+      toast('Changes discarded', 'success');
+    }
+
+    // --- Add new idea ---
+    function showAddForm() {
+      document.getElementById('add-form-container').classList.add('visible');
+      document.getElementById('new-title').focus();
+    }
+
+    function hideAddForm() {
+      document.getElementById('add-form-container').classList.remove('visible');
+      document.getElementById('new-title').value = '';
+      document.getElementById('new-description').value = '';
+      document.getElementById('new-tags').value = '';
+      document.getElementById('new-category').value = 'code';
+      document.getElementById('new-effort').value = 'side-project';
+    }
+
+    function addNewIdea() {
+      const title = document.getElementById('new-title').value.trim();
+      const description = document.getElementById('new-description').value.trim();
+      const category = document.getElementById('new-category').value;
+      const effort = document.getElementById('new-effort').value;
+      const tagsRaw = document.getElementById('new-tags').value;
+      const tags = tagsRaw.split(',').map(t => t.trim()).filter(Boolean);
+
+      if (!title) {
+        toast('Title is required', 'error');
+        return;
+      }
+
+      const maxId = ideas.reduce((max, i) => Math.max(max, i.id), 0);
+      const newIdea = {
+        id: maxId + 1,
+        title,
+        description: description || title,
+        category,
+        effort,
+        tags,
+        status: 'idea',
+        link: null,
+        reason: null,
+      };
+
+      ideas.push(newIdea);
+      markDirty();
+      hideAddForm();
+      render();
+      toast(`Added: "${title}"`, 'success');
+    }
+
+    // --- Edit idea ---
+    function startEdit(id) {
+      editingId = id;
+      render();
+    }
+
+    function cancelEdit() {
+      editingId = null;
+      render();
+    }
+
+    function saveEdit(id) {
+      const idea = ideas.find(i => i.id === id);
+      if (!idea) return;
+
+      const title = document.getElementById(`edit-title-${id}`).value.trim();
+      const description = document.getElementById(`edit-desc-${id}`).value.trim();
+      const category = document.getElementById(`edit-cat-${id}`).value;
+      const effort = document.getElementById(`edit-effort-${id}`).value;
+      const status = document.getElementById(`edit-status-${id}`).value;
+      const tagsRaw = document.getElementById(`edit-tags-${id}`).value;
+      const link = document.getElementById(`edit-link-${id}`).value.trim();
+      const tags = tagsRaw.split(',').map(t => t.trim()).filter(Boolean);
+
+      idea.title = title || idea.title;
+      idea.description = description || idea.description;
+      idea.category = category;
+      idea.effort = effort;
+      idea.status = status;
+      idea.tags = tags;
+      idea.link = link || null;
+
+      // If dropped, we might want a reason
+      if (status === 'dropped' && !idea.reason) {
+        const reason = prompt('Reason for dropping? (optional, press enter to skip)');
+        if (reason) idea.reason = reason;
+      }
+
+      editingId = null;
+      markDirty();
+      render();
+    }
+
+    function deleteIdea(id) {
+      if (!confirm('Delete this idea permanently?')) return;
+      ideas = ideas.filter(i => i.id !== id);
+      editingId = null;
+      markDirty();
+      render();
+    }
+
+    // --- Filters ---
+    function buildFilters() {
+      const statuses = [...new Set(ideas.map(i => i.status))];
+      const categories = [...new Set(ideas.map(i => i.category))];
+      const efforts = ['weekend', 'side-project', 'major'];
+      const tags = [...new Set(ideas.flatMap(i => i.tags))].sort();
+
+      renderFilterBtns('status-filters', statuses, 'status');
+      renderFilterBtns('category-filters', categories, 'category');
+      renderFilterBtns('effort-filters', efforts, 'effort');
+      renderFilterBtns('tag-filters', tags, 'tags');
+
+      document.getElementById('sort-select').addEventListener('change', (e) => {
+        sortBy = e.target.value;
+        render();
+      });
+    }
+
+    function renderFilterBtns(containerId, items, filterType) {
+      const container = document.getElementById(containerId);
+      items.forEach(item => {
+        const btn = document.createElement('button');
+        btn.className = 'filter-btn' + (activeFilters[filterType].has(item) ? ' active' : '');
+        btn.textContent = item;
+        btn.addEventListener('click', () => {
+          if (activeFilters[filterType].has(item)) {
+            activeFilters[filterType].delete(item);
+            btn.classList.remove('active');
+          } else {
+            activeFilters[filterType].add(item);
+            btn.classList.add('active');
+          }
+          render();
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    // --- Filter & Sort ---
+    function filterIdeas() {
+      return ideas.filter(idea => {
+        if (activeFilters.status.size > 0 && !activeFilters.status.has(idea.status)) return false;
+        if (activeFilters.category.size > 0 && !activeFilters.category.has(idea.category)) return false;
+        if (activeFilters.effort.size > 0 && !activeFilters.effort.has(idea.effort)) return false;
+        if (activeFilters.tags.size > 0 && !idea.tags.some(t => activeFilters.tags.has(t))) return false;
+        return true;
+      });
+    }
+
+    function sortIdeas(list) {
+      return [...list].sort((a, b) => {
+        if (sortBy === 'effort') return (effortOrder[a.effort] ?? 9) - (effortOrder[b.effort] ?? 9);
+        if (sortBy === 'category') return a.category.localeCompare(b.category);
+        return a.id - b.id;
+      });
+    }
+
+    // --- Render ---
+    function render() {
+      const filtered = sortIdeas(filterIdeas());
+      const grid = document.getElementById('ideas-grid');
+      const stats = document.getElementById('stats');
+
+      stats.textContent = `Showing ${filtered.length} of ${ideas.length} ideas`;
+
+      grid.innerHTML = filtered.map(idea => {
+        if (idea.id === editingId) return renderEditCard(idea);
+        return renderViewCard(idea);
+      }).join('');
+    }
+
+    function renderViewCard(idea) {
+      const titleHtml = idea.link
+        ? `<a href="${idea.link}" target="_blank">${escapeHtml(idea.title)}</a>`
+        : escapeHtml(idea.title);
+
+      const descPreview = idea.description.length > 180;
+      const descId = `desc-${idea.id}`;
+
+      return `
+        <div class="idea-card status-${idea.status}">
+          <button class="card-edit-btn" onclick="startEdit(${idea.id})">edit</button>
+          <div class="card-header">
+            <span class="card-title">${titleHtml}</span>
+            <span class="effort-badge effort-${idea.effort}">${idea.effort}</span>
+          </div>
+          <div class="card-description" id="${descId}">${escapeHtml(idea.description)}</div>
+          ${descPreview ? `<button class="expand-btn" onclick="toggleExpand('${descId}', this)">show more</button>` : ''}
+          <div class="card-tags">
+            ${idea.tags.map(t => `<span class="tag">${t}</span>`).join('')}
+          </div>
+          <div class="card-meta">
+            <span class="category-badge cat-${idea.category}">${idea.category}</span>
+            <span class="status-label">${idea.status}</span>
+          </div>
+          ${idea.reason ? `<div class="drop-reason">Dropped: ${escapeHtml(idea.reason)}</div>` : ''}
+        </div>
+      `;
+    }
+
+    function renderEditCard(idea) {
+      return `
+        <div class="idea-card editing">
+          <div class="edit-form">
+            <div class="edit-row">
+              <label>Title</label>
+              <input class="edit-input" type="text" id="edit-title-${idea.id}" value="${escapeAttr(idea.title)}">
+            </div>
+            <div class="edit-row">
+              <label>Desc</label>
+            </div>
+            <textarea class="edit-textarea" id="edit-desc-${idea.id}">${escapeHtml(idea.description)}</textarea>
+            <div class="edit-row">
+              <label>Category</label>
+              <select class="edit-select" id="edit-cat-${idea.id}">
+                <option value="code" ${idea.category === 'code' ? 'selected' : ''}>code</option>
+                <option value="art" ${idea.category === 'art' ? 'selected' : ''}>art</option>
+                <option value="learning" ${idea.category === 'learning' ? 'selected' : ''}>learning</option>
+              </select>
+            </div>
+            <div class="edit-row">
+              <label>Effort</label>
+              <select class="edit-select" id="edit-effort-${idea.id}">
+                <option value="weekend" ${idea.effort === 'weekend' ? 'selected' : ''}>weekend</option>
+                <option value="side-project" ${idea.effort === 'side-project' ? 'selected' : ''}>side-project</option>
+                <option value="major" ${idea.effort === 'major' ? 'selected' : ''}>major</option>
+              </select>
+            </div>
+            <div class="edit-row">
+              <label>Status</label>
+              <select class="edit-select" id="edit-status-${idea.id}">
+                <option value="idea" ${idea.status === 'idea' ? 'selected' : ''}>idea</option>
+                <option value="ongoing" ${idea.status === 'ongoing' ? 'selected' : ''}>ongoing</option>
+                <option value="done" ${idea.status === 'done' ? 'selected' : ''}>done</option>
+                <option value="dropped" ${idea.status === 'dropped' ? 'selected' : ''}>dropped</option>
+              </select>
+            </div>
+            <div class="edit-row">
+              <label>Tags</label>
+              <input class="edit-input" type="text" id="edit-tags-${idea.id}" value="${idea.tags.join(', ')}">
+            </div>
+            <div class="edit-row">
+              <label>Link</label>
+              <input class="edit-input" type="text" id="edit-link-${idea.id}" value="${idea.link || ''}" placeholder="https://github.com/...">
+            </div>
+            <div class="edit-actions">
+              <button class="btn btn-danger btn-small" onclick="deleteIdea(${idea.id})">Delete</button>
+              <button class="btn btn-small" onclick="cancelEdit()">Cancel</button>
+              <button class="btn btn-primary btn-small" onclick="saveEdit(${idea.id})">Save</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleExpand(descId, btn) {
+      const el = document.getElementById(descId);
+      el.classList.toggle('expanded');
+      btn.textContent = el.classList.contains('expanded') ? 'show less' : 'show more';
+    }
+
+    // --- Helpers ---
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    function escapeAttr(text) {
+      return text.replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function toast(message, type = 'success') {
+      const el = document.createElement('div');
+      el.className = `toast toast-${type}`;
+      el.textContent = message;
+      document.body.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; }, 2500);
+      setTimeout(() => el.remove(), 3000);
+    }
+
+    // --- Warn before leaving with unsaved changes ---
+    window.addEventListener('beforeunload', (e) => {
+      if (hasUnsavedChanges) {
+        e.preventDefault();
+        e.returnValue = '';
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>
