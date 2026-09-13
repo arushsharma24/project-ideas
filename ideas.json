@@ -5,7 +5,11 @@
     "description": "Monthly salary calculator post tax (basic and advanced)",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "tool", "solve-my-problem"],
+    "tags": [
+      "web",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -16,7 +20,11 @@
     "description": "An expenses analysis tool",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "tool", "solve-my-problem"],
+    "tags": [
+      "web",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -27,7 +35,10 @@
     "description": "Equivalent Salary Converter (customize parameters such as country, have estimates around, have a few standard results shown, have some graphs, give suggestions)",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "tool"],
+    "tags": [
+      "web",
+      "tool"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -38,7 +49,11 @@
     "description": "A website where users can add a song and a group of pictures and then you can get the pics to be at the beat. (Need to check how people currently do this)",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "music", "fun"],
+    "tags": [
+      "web",
+      "music",
+      "fun"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -49,7 +64,10 @@
     "description": "A website where users can vote on what they think is a popular party song.",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "fun"],
+    "tags": [
+      "web",
+      "fun"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -60,7 +78,12 @@
     "description": "A simple android app to download and watch youtube videos / playlists (solve my own problems)",
     "category": "code",
     "effort": "weekend",
-    "tags": ["mobile", "android", "tool", "solve-my-problem"],
+    "tags": [
+      "mobile",
+      "android",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -71,7 +94,10 @@
     "description": "Make something to learn generative AI hands on (for eg. make one photo into a trippy long video thingy)",
     "category": "learning",
     "effort": "side-project",
-    "tags": ["ai-ml", "fun"],
+    "tags": [
+      "ai-ml",
+      "fun"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -79,10 +105,14 @@
   {
     "id": 8,
     "title": "Nothing Phone Compass Heart Widget",
-    "description": "A widget for the nothing phone compass app like instead of north, it shows only one direction with the heart \u2764\ufe0f icon instead of the standard N for north. The heart icon will basically point towards the location the user has saved as his heart.",
+    "description": "A widget for the nothing phone compass app like instead of north, it shows only one direction with the heart ❤️ icon instead of the standard N for north. The heart icon will basically point towards the location the user has saved as his heart.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "android", "fun"],
+    "tags": [
+      "mobile",
+      "android",
+      "fun"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -93,7 +123,11 @@
     "description": "A page where a family can have members upload their medical reports and see stats",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "tool", "solve-my-problem"],
+    "tags": [
+      "web",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -104,7 +138,11 @@
     "description": "A gamified app to help users clean up their rooms ( story - and then there were none )",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "fun", "productivity"],
+    "tags": [
+      "mobile",
+      "fun",
+      "productivity"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -115,7 +153,11 @@
     "description": "Hair loss quantification from images app - big and great project.",
     "category": "code",
     "effort": "major",
-    "tags": ["ai-ml", "mobile", "portfolio"],
+    "tags": [
+      "ai-ml",
+      "mobile",
+      "portfolio"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -126,7 +168,11 @@
     "description": "A spotlight alternative for android - instead of the app drawer, open this search window with glassy background",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "android", "tool"],
+    "tags": [
+      "mobile",
+      "android",
+      "tool"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -137,7 +183,12 @@
     "description": "An app - Do This Now - When you open this app, have a few screens to choose from - Explore (have list of tasks), where you can have filters to choose from all the tasks that you have, based on how much time do you want to spend on the task, what type of tasks are okay (physical work, mentally dull work, challenging work, thought provoking work, artistic work etc). The aim is for this app to be something that a user can make a part of their life and can open this and decide what to do. Home screen can have charts on past activity, productivity spikes, motivational quotes etc. To add the tasks, have a hovering circular + in the bottom right like usual, and make the process of adding a task easy - try to not make all criteria compulsary. And in filters add a check to \"allow untagged tasks\" so basically if there are a few un tagged tasks, they also show up.\n\n[Merged: Activity Log Tracker]\nApp to track my activity log of the day (somewhat on the same lines as the above)\n- Every 30mins, send a notification - log what I was doing in the last 3x 10-minute buckets\n- Have a mode to start a mode - ask confirmation to continue every 30 mins\n\n[Merged: Anti-Procrastination Reminder]\nA reminder app that gives a reminder every 10 minutes to ask if the user is procrastinating or not.\n- Can have multi device popups to ask.\n- Obviously have the ability to configure time bracket.\n\n[Merged: Wear This / Outfit Planning]\nAn extension of Do This Now - Wear This - give filters like event, time of the day, weather, season etc, and get outfit suggestions. First the user would have to add the clothes and all, so an important part of this becomes making that data entry UI simpler.\n\nAn app to plan outfits. Input of clothes that you have. Parameters: type of occassion, how dressed you want to look, comfort vs looks, how 'decently' do you want to be dressed. Implementation: Use some LLM. credits for idea: @itslapetus",
     "category": "code",
     "effort": "major",
-    "tags": ["mobile", "productivity", "ai-ml", "solve-my-problem"],
+    "tags": [
+      "mobile",
+      "productivity",
+      "ai-ml",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -148,7 +199,12 @@
     "description": "A web page to track what projects I am working on. Ask me to enter data everyday, have some reminder. Maybe have an app for this.\n\n[Merged: Project Tracker Tool]\nA project tracker tool (a website or app), simple interface where I can select to make an entry of progress of projects. Then show them with good visualizations.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "tool", "solve-my-problem", "productivity"],
+    "tags": [
+      "web",
+      "tool",
+      "solve-my-problem",
+      "productivity"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -159,7 +215,10 @@
     "description": "A simple website which shows if you had bought that IPO, how much money you would have today. Just a random and fun website.",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "fun"],
+    "tags": [
+      "web",
+      "fun"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -170,7 +229,11 @@
     "description": "Simple counter app that shows a graph (eg count of junk food)",
     "category": "code",
     "effort": "weekend",
-    "tags": ["mobile", "tool", "solve-my-problem"],
+    "tags": [
+      "mobile",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -181,7 +244,12 @@
     "description": "Insta reel doomscroll detector",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "android", "tool", "solve-my-problem"],
+    "tags": [
+      "mobile",
+      "android",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -192,7 +260,11 @@
     "description": "Figure out how to make those satisfying videos of things bouncing, colors and sizes changing.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "fun", "video"],
+    "tags": [
+      "web",
+      "fun",
+      "video"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -203,7 +275,11 @@
     "description": "A page to just have different vibes (anarchy, peace, annoying-afternoon and so on). On clicking that a selector can be in the middle of the page (no scroll) to select between pages. when selected, change the BG and music to give those vibes. Have a popup option too so that that vibe has a page of it's own which can be embedded, used in the bg etc.",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "fun", "music"],
+    "tags": [
+      "web",
+      "fun",
+      "music"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -214,7 +290,11 @@
     "description": "A bot that can basically act like a person who connects people. For example I'll tell them that I want this done or need to know more about this, now there should be a list or something of concerned people for different things and it should reach out to that person deciding on the information that is passed to it. Soukds like a good automation idea to me.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["ai-ml", "tool", "productivity"],
+    "tags": [
+      "ai-ml",
+      "tool",
+      "productivity"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -225,7 +305,12 @@
     "description": "An app to first configure and then be able to explore fractals. Give modification options like equations, colour, and also simplified options like patterns. Also have music in the background. Make it like a game that you can go anywhere and then we generate those fractals.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "fun", "music", "creative-coding"],
+    "tags": [
+      "web",
+      "fun",
+      "music",
+      "creative-coding"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -236,7 +321,11 @@
     "description": "A tool which takes a video (anime compilation) and gives out a list of timestamps against which anime was there.",
     "category": "code",
     "effort": "major",
-    "tags": ["ai-ml", "video", "tool"],
+    "tags": [
+      "ai-ml",
+      "video",
+      "tool"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -247,7 +336,11 @@
     "description": "Program that takes in a song and seperates into its component instruments. Will need to figure out how to separate the mixed signals.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["music", "ai-ml", "signal-processing"],
+    "tags": [
+      "music",
+      "ai-ml",
+      "signal-processing"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -258,7 +351,11 @@
     "description": "A program simulating a robot with it's own chain of thoughts, speech, hand gestures, vision, hearing. Simulation of life and how children grow.",
     "category": "code",
     "effort": "major",
-    "tags": ["ai-ml", "fun", "creative-coding"],
+    "tags": [
+      "ai-ml",
+      "fun",
+      "creative-coding"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -269,7 +366,9 @@
     "description": "A video montage of Amritsar.",
     "category": "art",
     "effort": "weekend",
-    "tags": ["video"],
+    "tags": [
+      "video"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -280,7 +379,10 @@
     "description": "A video of a me playing a song one note at a time, with those small chunks of videos combined. Can also make this a coding idea where I take in those videos and it outputs all those combined.",
     "category": "art",
     "effort": "weekend",
-    "tags": ["video", "music"],
+    "tags": [
+      "video",
+      "music"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -291,7 +393,9 @@
     "description": "A small trip montage",
     "category": "art",
     "effort": "weekend",
-    "tags": ["video"],
+    "tags": [
+      "video"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -302,7 +406,9 @@
     "description": "A video with a voiceover of me talking",
     "category": "art",
     "effort": "weekend",
-    "tags": ["video"],
+    "tags": [
+      "video"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -313,7 +419,11 @@
     "description": "A music video with AI generated video background with my own custom music made with FL Studio",
     "category": "art",
     "effort": "side-project",
-    "tags": ["video", "music", "ai-ml"],
+    "tags": [
+      "video",
+      "music",
+      "ai-ml"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -324,7 +434,9 @@
     "description": "An AMV",
     "category": "art",
     "effort": "weekend",
-    "tags": ["video"],
+    "tags": [
+      "video"
+    ],
     "status": "idea",
     "link": null,
     "reason": null
@@ -335,7 +447,11 @@
     "description": "App to quickly open PDFs",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "tool", "solve-my-problem"],
+    "tags": [
+      "mobile",
+      "tool",
+      "solve-my-problem"
+    ],
     "status": "ongoing",
     "link": "https://github.com/arushsharma24/quick-pdf",
     "reason": null
@@ -346,7 +462,10 @@
     "description": "My own portfolio website: arushsharma24.github.io\n- Hosted on arushsharma24.github.io\n- Build using Next.JS\n- Add images and some basic CSS fixes.\n- Have a page called - Playground - where link to projects I have built\n- Have simple games with a pretty UI - for example like a TicTacToe game",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "portfolio"],
+    "tags": [
+      "web",
+      "portfolio"
+    ],
     "status": "ongoing",
     "link": "https://github.com/arushsharma24/arushsharma24.github.io",
     "reason": null
@@ -357,7 +476,9 @@
     "description": "A basic mobile app: Simple Webview App",
     "category": "code",
     "effort": "weekend",
-    "tags": ["mobile"],
+    "tags": [
+      "mobile"
+    ],
     "status": "done",
     "link": "https://github.com/arushsharma24/simple-webview-app",
     "reason": null
@@ -368,7 +489,10 @@
     "description": "Metronome app",
     "category": "code",
     "effort": "weekend",
-    "tags": ["mobile", "music"],
+    "tags": [
+      "mobile",
+      "music"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Tons exist, low learning value"
@@ -379,7 +503,10 @@
     "description": "Splitwise app",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "tool"],
+    "tags": [
+      "mobile",
+      "tool"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Splitwise already exists, not worth rebuilding"
@@ -390,7 +517,11 @@
     "description": "Android bubblewrap game",
     "category": "code",
     "effort": "weekend",
-    "tags": ["mobile", "android", "fun"],
+    "tags": [
+      "mobile",
+      "android",
+      "fun"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Fun for an afternoon but not really a project"
@@ -401,7 +532,9 @@
     "description": "A game.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["fun"],
+    "tags": [
+      "fun"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Too vague to be actionable"
@@ -412,7 +545,9 @@
     "description": "Barebones OS designed for a specific task. For example, a picture shower, a movie fetcher and player.",
     "category": "code",
     "effort": "major",
-    "tags": ["systems"],
+    "tags": [
+      "systems"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Massively scoped, stated use cases don't justify building an OS"
@@ -423,7 +558,10 @@
     "description": "Something similar to ray.so",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "tool"],
+    "tags": [
+      "web",
+      "tool"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "AI makes it trivial"
@@ -434,7 +572,10 @@
     "description": "Simple note/journal app / something similar to the talk to myself app, keep it like a chat app like WhatsApp where you can have different chats with your own self.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "tool"],
+    "tags": [
+      "mobile",
+      "tool"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not interested anymore"
@@ -445,7 +586,10 @@
     "description": "Website which just does two things on reload:\n- Have a quote from an anime\n- Set the background to a scene (as close as possible to that quote).",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "fun"],
+    "tags": [
+      "web",
+      "fun"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "AI makes it trivial"
@@ -456,7 +600,10 @@
     "description": "Make a meme fetch tool (ref: awesome-fetch)",
     "category": "code",
     "effort": "weekend",
-    "tags": ["tool", "fun"],
+    "tags": [
+      "tool",
+      "fun"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not interested anymore"
@@ -467,7 +614,10 @@
     "description": "Good looking website for password strength checker.",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web", "tool"],
+    "tags": [
+      "web",
+      "tool"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "AI makes it trivial"
@@ -478,7 +628,9 @@
     "description": "An application using voila",
     "category": "code",
     "effort": "weekend",
-    "tags": ["web"],
+    "tags": [
+      "web"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not interested anymore"
@@ -489,7 +641,10 @@
     "description": "General Quotes API by searching using an LLM. (The anime idea already exists and is pretty huge).",
     "category": "code",
     "effort": "side-project",
-    "tags": ["ai-ml", "web"],
+    "tags": [
+      "ai-ml",
+      "web"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not worth building for self"
@@ -500,7 +655,10 @@
     "description": "Simple interface wala local play poker game",
     "category": "code",
     "effort": "side-project",
-    "tags": ["web", "fun"],
+    "tags": [
+      "web",
+      "fun"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not interested anymore"
@@ -511,7 +669,10 @@
     "description": "Clipboard manager - simple app. Name:- \"clipbored\"",
     "category": "code",
     "effort": "weekend",
-    "tags": ["desktop", "tool"],
+    "tags": [
+      "desktop",
+      "tool"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not worth building for self"
@@ -522,7 +683,10 @@
     "description": "A web browser",
     "category": "code",
     "effort": "major",
-    "tags": ["desktop", "systems"],
+    "tags": [
+      "desktop",
+      "systems"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not worth building for self"
@@ -533,7 +697,10 @@
     "description": "Make something with the Nothing Glyph Developer Kit",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "android"],
+    "tags": [
+      "mobile",
+      "android"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not interested anymore"
@@ -544,7 +711,10 @@
     "description": "An app which can give notifications on your phone based on changes on a website. Make it configurable.",
     "category": "code",
     "effort": "side-project",
-    "tags": ["mobile", "tool"],
+    "tags": [
+      "mobile",
+      "tool"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not worth building for self"
@@ -555,7 +725,10 @@
     "description": "A messaging app with some unique features like:\n- Silent video on while they type (basically text + video, no audio)\n- Ability to leave conversation and other body language gestures; basically, some way to include body language.",
     "category": "code",
     "effort": "major",
-    "tags": ["mobile", "fun"],
+    "tags": [
+      "mobile",
+      "fun"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Not interested anymore"
@@ -566,9 +739,24 @@
     "description": "A video montage of Roorkee, will need to take more videos of it.",
     "category": "art",
     "effort": "weekend",
-    "tags": ["video"],
+    "tags": [
+      "video"
+    ],
     "status": "dropped",
     "link": null,
     "reason": "Will need to take more videos, not pursuing"
+  },
+  {
+    "id": 53,
+    "title": "me now",
+    "description": "a list of interesting questions - such as the kind of music I'm listening to nowadays, a few simple philosophical questions, a couple open ended questions. Can go deeper like if someone couldn't talk to you and saw only your actions in the past 30 days, then what would they think your goals aspirations are? or maybe the page itself can do this processing. ai can decide if we have enough data to give out an answer and then we do.\n\nvalue: on it's own privately - point being to get a sort of marker in time as to what kind of a person I am, only to look back at in the future, and to introspect\ncan also be thought of catering to a social element, a simpler quiz, quicker but still core relevant",
+    "category": "code",
+    "effort": "side-project",
+    "tags": [
+      "fun"
+    ],
+    "status": "idea",
+    "link": null,
+    "reason": null
   }
 ]
