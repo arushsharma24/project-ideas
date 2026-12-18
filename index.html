@@ -389,7 +389,10 @@
       <button class="btn" id="settings-btn">Settings</button>
     </div>
   </div>
-  <p class="subtitle">by arushsharma24 &mdash; filter, sort, browse, and edit</p>
+  <p class="subtitle">
+    by arushsharma24 &mdash; filter, sort, browse, and edit
+    <span id="ideas-updated" hidden>&middot; Ideas last updated <time datetime=""></time></span>
+  </p>
 
   <!-- Add Idea Form -->
   <div class="add-form-container" id="add-form-container">
@@ -491,9 +494,29 @@
       originalIdeas = JSON.parse(JSON.stringify(ideas));
       buildFilters();
       render();
+      showIdeasUpdated(document.querySelector('#ideas-updated time').dateTime);
 
       document.getElementById('add-btn').addEventListener('click', showAddForm);
       document.getElementById('settings-btn').addEventListener('click', showSettings);
+    }
+
+    function showIdeasUpdated(timestamp) {
+      if (!timestamp) return;
+      const date = new Date(timestamp);
+      if (Number.isNaN(date.getTime())) return;
+
+      const label = document.getElementById('ideas-updated');
+      const time = label.querySelector('time');
+      time.dateTime = date.toISOString();
+      time.textContent = date.toLocaleString(undefined, {
+        year: 'numeric',
+        month: 'short',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit',
+        timeZoneName: 'short',
+      });
+      label.hidden = false;
     }
 
     // --- Token management ---
@@ -608,6 +631,8 @@
         originalIdeas = JSON.parse(JSON.stringify(ideas));
         markClean();
         toast('Saved to GitHub!', 'success');
+        const result = await putRes.json().catch(() => null);
+        showIdeasUpdated(result?.commit?.committer?.date);
       } catch (err) {
         toast(`Save failed: ${err.message}`, 'error');
       }

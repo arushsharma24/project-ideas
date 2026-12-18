@@ -6,6 +6,7 @@ on:
     paths:
       - 'index.html'
       - 'ideas.json'
+      - '.github/workflows/pages.yml'
 
 permissions:
   pages: write
@@ -23,6 +24,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set ideas last updated timestamp
+        run: |
+          timestamp=$(git log -1 --format=%cI -- ideas.json)
+          test -n "$timestamp"
+          sed -i "s|<time datetime=\"\"></time>|<time datetime=\"$timestamp\"></time>|" index.html
       - uses: actions/configure-pages@v4
       - uses: actions/upload-pages-artifact@v3
         with:
