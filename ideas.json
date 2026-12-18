@@ -758,5 +758,49 @@
     "status": "idea",
     "link": null,
     "reason": null
+  },
+  {
+    "id": 54,
+    "title": "Punjabi Bolify",
+    "description": "Lyrics and meanings for Punjabi songs. Start with a small Punjabi catalog, potentially use agents to help populate it, and expand to more local languages over time.",
+    "category": "code",
+    "effort": "side-project",
+    "tags": [
+      "music",
+      "language"
+    ],
+    "status": "idea",
+    "link": null,
+    "reason": null
+  },
+  {
+    "id": 55,
+    "title": "Personal Finance Analyzer",
+    "description": "Bring my financial data together so I can answer the questions I've had for a long time. Start with a question I actually want answered, then explore using a local Ollama model to ask questions about the data.",
+    "category": "code",
+    "effort": "side-project",
+    "tags": [
+      "finance",
+      "data",
+      "ai-ml"
+    ],
+    "status": "idea",
+    "link": null,
+    "reason": null
+  },
+  {
+    "id": 56,
+    "title": "Punjabi Song Animations",
+    "description": "Make animations set to Punjabi songs. Start with one short clip for a song I love.",
+    "category": "art",
+    "effort": "side-project",
+    "tags": [
+      "music",
+      "animation",
+      "video"
+    ],
+    "status": "idea",
+    "link": null,
+    "reason": null
   }
 ]
